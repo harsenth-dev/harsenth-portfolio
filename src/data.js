@@ -95,7 +95,7 @@ export const projects = [
 ]
 
 
-export const certificates = [   ['certificates/nasscom-genai.png', 'Gen AI Certification Program', 'NASSCOM FutureSkills Prime · Gold · 09/12/2026'],   ['certificates/nasscom-fullstack.png', 'Full Stack Web Development Hybrid Training Program', 'NASSCOM · Gold · 19/12/2026'],   ['certificates/nasscom-python.png', 'Course on Python', 'NASSCOM · Gold · 19/12/2026'],
+export const certificates = [  ['certificates/certificate-CERT-1796879594223.png', 'Gen AI', 'SFJ · NASSCOM · Issued 10/12/2026'],   ['certificates/nasscom-genai.png', 'Gen AI Certification Program', 'NASSCOM FutureSkills Prime · Gold · 09/12/2026'],   ['certificates/nasscom-fullstack.png', 'Full Stack Web Development Hybrid Training Program', 'NASSCOM · Gold · 19/12/2026'],   ['certificates/nasscom-python.png', 'Course on Python', 'NASSCOM · Gold · 19/12/2026'],
   ['cert-ai-automation-project.jpg','AI Workflow & Automation Project','NxtWave Academy · Project completion'],
   ['cert-ai-workflow-make.jpg','AI Workflow & Automation using Make.com','NxtWave Academy'],
   ['cert-aws-fundamentals.jpg','AWS Fundamentals','NxtWave Academy'],
