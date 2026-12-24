@@ -3,7 +3,7 @@ export const projects = [
   {
     number: '01',
     category: 'BACKEND ENGINEERING',
-    title: 'LedgerForge',
+    title: 'LedgerForge',    link: 'https://github.com/harsenth12/ledgerforge',
     description: 'A FastAPI-based employee, payroll and accounting platform with structured data models, migrations and automated tests.',
     stack: ['Python', 'FastAPI', 'SQLAlchemy', 'Alembic', 'PostgreSQL'],
     visual: 'ledger',
@@ -55,7 +55,7 @@ export const projects = [
   {
     number: '07',
     category: 'RECOMMENDER SYSTEMS',
-    title: 'Personalized Book Recommender',
+    title: 'Personalized Book Recommender',    link: 'https://github.com/harsenth12/book-recommendation-system',
     description: 'A recommendation concept designed to help readers discover books aligned with their interests.',
     stack: ['Python', 'Recommendation Systems', 'Data'],
     visual: 'books',
@@ -85,7 +85,7 @@ export const projects = [
   {
     number: '10',
     category: 'DATA ANALYTICS',
-    title: 'Farmer Data Analytics',
+    title: 'Farmer Data Analytics',    link: 'https://github.com/harsenth12/agricultural-analytcs',
     description: 'A data analytics project focused on turning agricultural information into useful insights.',
     stack: ['Python', 'Pandas', 'Power BI'],
     visual: 'farmer',
@@ -95,7 +95,7 @@ export const projects = [
 ]
 
 
-export const certificates = [
+export const certificates = [   ['certificates/nasscom-genai.png', 'Gen AI Certification Program', 'NASSCOM FutureSkills Prime · Gold · 09/12/2026'],   ['certificates/nasscom-fullstack.png', 'Full Stack Web Development Hybrid Training Program', 'NASSCOM · Gold · 19/12/2026'],   ['certificates/nasscom-python.png', 'Course on Python', 'NASSCOM · Gold · 19/12/2026'],
   ['cert-ai-automation-project.jpg','AI Workflow & Automation Project','NxtWave Academy · Project completion'],
   ['cert-ai-workflow-make.jpg','AI Workflow & Automation using Make.com','NxtWave Academy'],
   ['cert-aws-fundamentals.jpg','AWS Fundamentals','NxtWave Academy'],
