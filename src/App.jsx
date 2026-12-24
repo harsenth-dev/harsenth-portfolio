@@ -106,7 +106,7 @@ function App() {
           <SectionLabel number="02" note="PROJECTS & EXPERIMENTS">SELECTED WORK</SectionLabel>
           <div className="section-intro"><h2>Selected work.<br/><em>Built to solve.</em></h2><p>A range of projects across backend engineering, machine learning, computer vision, data and recommendation systems.</p></div>
           <div className="project-grid">{projects.map(project => <ProjectCard key={project.number} project={project}/>)}</div>
-          <div className="section-outro">More experiments and code <a href="https://github.com/harsenth12" target="_blank" rel="noreferrer">on GitHub <ArrowUpRight size={14}/></a></div>
+          <div className="section-outro">More experiments and code <a href="https://github.com/harsenth-dev" target="_blank" rel="noreferrer">on GitHub <ArrowUpRight size={14}/></a></div>
         </section>
 
         <section className="section content-width" id="skills">
@@ -140,7 +140,7 @@ function App() {
           <div className="contact-layout"><div><div className="eyebrow"><i/> OPEN TO OPPORTUNITIES & COLLABORATIONS</div><h2>Let's build<br/><em>something useful.</em></h2><p>Interested in software development, backend engineering, data and AI opportunities. If you have a thoughtful problem to solve, I'd be glad to connect.</p></div>
             <div className="contact-links">
               <a href="mailto:harsenth567@gmail.com"><span><Mail/> EMAIL</span><b>harsenth567@gmail.com</b><ArrowUpRight/></a>
-              <a href="https://github.com/harsenth12" target="_blank" rel="noreferrer"><span><Github/> GITHUB</span><b>github.com/harsenth12</b><ArrowUpRight/></a>
+              <a href="https://github.com/harsenth-dev" target="_blank" rel="noreferrer"><span><Github/> GITHUB</span><b>github.com/harsenth-dev</b><ArrowUpRight/></a>
               <a href="https://www.linkedin.com/in/harsenth-senthil/" target="_blank" rel="noreferrer"><span><Linkedin/> LINKEDIN</span><b>linkedin.com/in/harsenth-senthil</b><ArrowUpRight/></a>
             </div>
           </div>
