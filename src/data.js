@@ -3,7 +3,7 @@ export const projects = [
   {
     number: '01',
     category: 'BACKEND ENGINEERING',
-    title: 'LedgerForge',    link: 'https://github.com/harsenth12/ledgerforge',
+    title: 'LedgerForge',    link: 'https://github.com/harsenth-dev/ledgerforge',
     description: 'A FastAPI-based employee, payroll and accounting platform with structured data models, migrations and automated tests.',
     stack: ['Python', 'FastAPI', 'SQLAlchemy', 'Alembic', 'PostgreSQL'],
     visual: 'ledger',
@@ -55,7 +55,7 @@ export const projects = [
   {
     number: '07',
     category: 'RECOMMENDER SYSTEMS',
-    title: 'Personalized Book Recommender',    link: 'https://github.com/harsenth12/book-recommendation-system',
+    title: 'Personalized Book Recommender',    link: 'https://github.com/harsenth-dev/book-recommendation-system',
     description: 'A recommendation concept designed to help readers discover books aligned with their interests.',
     stack: ['Python', 'Recommendation Systems', 'Data'],
     visual: 'books',
@@ -85,7 +85,7 @@ export const projects = [
   {
     number: '10',
     category: 'DATA ANALYTICS',
-    title: 'Farmer Data Analytics',    link: 'https://github.com/harsenth12/agricultural-analytcs',
+    title: 'Farmer Data Analytics',    link: 'https://github.com/harsenth-dev/agricultural-analytcs',
     description: 'A data analytics project focused on turning agricultural information into useful insights.',
     stack: ['Python', 'Pandas', 'Power BI'],
     visual: 'farmer',
