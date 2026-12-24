@@ -7,7 +7,7 @@ export default function ProjectCard({ project }) {
       {project.image ? <img src={`/assets/${project.image}`} alt="" loading="lazy"/> : <div className="project-art-type">{project.mark}</div>}
       <span className="project-category">{project.number} / {project.category}</span>
       {project.sub && <small className="project-sub">{project.sub}</small>}
-      <ArrowUpRight className="project-arrow" size={18}/>
+      {project.link && <a href={project.link} target="_blank" rel="noreferrer" aria-label={`${project.title} on GitHub`}><ArrowUpRight className="project-arrow" size={18}/></a>}
     </div>
     <div className="project-details">
       <div className="project-title-row"><h3>{project.title}</h3><span>{project.number}</span></div>
