@@ -23,7 +23,7 @@ function App() {
           <motion.div className="hero-copy" initial="hidden" animate="visible" variants={reveal}>
             <div className="eyebrow"><i/> SOFTWARE DEVELOPER <span>·</span> CHENNAI, INDIA</div>
             <h1>Building useful<br/>software, <em>thoughtfully.</em></h1>
-            <p className="hero-lede">I'm Harsenth — a Computer Science graduate focused on Python development, backend systems, data analytics and AI-powered applications. I enjoy turning real-world problems into practical digital solutions.</p>
+            <p className="hero-lede">I'm Harsenth Senthil — a Computer Science graduate focused on Python development, backend systems, data analytics and AI-powered applications. I enjoy turning real-world problems into practical digital solutions.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#work">Explore selected work <ArrowUpRight size={16}/></a>
               <a className="button button-quiet" href="#contact">Let's connect</a>
@@ -139,14 +139,14 @@ function App() {
           <SectionLabel number="06" note="LET'S CONNECT">CONTACT</SectionLabel>
           <div className="contact-layout"><div><div className="eyebrow"><i/> OPEN TO OPPORTUNITIES & COLLABORATIONS</div><h2>Let's build<br/><em>something useful.</em></h2><p>Interested in software development, backend engineering, data and AI opportunities. If you have a thoughtful problem to solve, I'd be glad to connect.</p></div>
             <div className="contact-links">
-              <a href="mailto:harsenths567@gmail.com"><span><Mail/> EMAIL</span><b>harsenths567@gmail.com</b><ArrowUpRight/></a>
+              <a href="mailto:harsenth567@gmail.com"><span><Mail/> EMAIL</span><b>harsenth567@gmail.com</b><ArrowUpRight/></a>
               <a href="https://github.com/harsenth12" target="_blank" rel="noreferrer"><span><Github/> GITHUB</span><b>github.com/harsenth12</b><ArrowUpRight/></a>
               <a href="https://www.linkedin.com/in/harsenth-senthil/" target="_blank" rel="noreferrer"><span><Linkedin/> LINKEDIN</span><b>linkedin.com/in/harsenth-senthil</b><ArrowUpRight/></a>
             </div>
           </div>
         </section>
       </main>
-      <footer className="footer content-width"><a className="wordmark" href="#top">HARSENTH<span>.</span>DEV</a><span>DESIGNED & BUILT WITH INTENT</span><span>© {new Date().getFullYear()} HARSENTH SENTHIL</span></footer>
+      <footer className="footer content-width"><a className="wordmark" href="#top">HARSENTH<span>.</span>DEV</a><span>DESIGNED & BUILT WITH INTENT</span><span>{'© '}{new Date().getFullYear()}{' HARSENTH SENTHIL'} SENTHIL</span></footer>
     </motion.div>}
   </div>
 }
